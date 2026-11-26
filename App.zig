@@ -54,6 +54,12 @@ pub fn from(theme: kosm.Theme) App {
     } };
 }
 
+/// What `kosm doctor` checks: Steam installed, as the `steam` command.
+pub fn checkup(self: App) kosm.Checkup {
+    _ = self;
+    return .{ .program = .{ .command = "steam" } };
+}
+
 /// Sets every set color and the font in `file`. With nothing set, the file is not read.
 pub fn apply(self: App, output: *kosm.Output) !void {
     var scheme: ?kosm.Output.Selection = null;

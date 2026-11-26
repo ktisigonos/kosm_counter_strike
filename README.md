@@ -13,6 +13,8 @@ foreground and the accent. The backgrounds take the theme's `background_alpha`, 
 translucent like the rest of the kosmos. The title bar and the disabled overlay stay transparent, as shipped.
 The font is left alone.
 
+`kosm doctor` checks that Steam is installed, as the `steam` command.
+
 ## Fields
 
 | Field | Default |
